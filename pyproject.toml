@@ -1,0 +1,31 @@
+[project]
+name = "doordash-receipt-scraper"
+version = "2.0.0"
+description = "Download, organize, and submit DoorDash receipts for insurance claims"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Joseph Sindel", email = "joesindel+doordash_receipts@gmail.com" }]
+requires-python = ">=3.8"
+keywords = ["doordash", "receipts", "insurance", "pdf", "automation"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    "playwright>=1.44.0",
+    "pdfplumber>=0.11.0",
+]
+
+[project.scripts]
+doordash-receipts = "doordash_receipts:main"
+
+[project.urls]
+Repository = "https://github.com/joesindel/doordash-receipt-scraper"
+Issues = "https://github.com/joesindel/doordash-receipt-scraper/issues"
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
